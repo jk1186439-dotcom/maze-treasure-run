@@ -1,36 +1,39 @@
-# 迷宫寻宝 Maze Treasure Run
+# Maze Treasure Run · 迷宫寻宝
 
-每局都是一座新迷宫的免费网页小游戏：先收集 3 颗宝石，再抵达出口。纯单文件 HTML/CSS/JS，离线可用，免注册、不上传任何数据。
+Every run is a new maze: collect 3 gems, then reach the exit. Three difficulties, timer, move counter and hint path, offline.
 
-**在线玩**：https://jk1186439-dotcom.github.io/maze-treasure-run/
+**Live demo:** https://jk1186439-dotcom.github.io/maze-treasure-run/
 
-## 玩法
+[简体中文](README.zh-CN.md)
 
-- 黄色圆点是你，◆ 是宝石，🏁 是出口；集齐 3 颗宝石前出口上锁。
-- 三种难度：简单 11×11 / 普通 15×15 / 困难 21×21。
-- 计时、计步，每种难度单独记录最佳成绩（存在浏览器 localStorage）。
-- 每局 3 次「提示路径」，短暂画出到下一个目标的最短路线。
-- 操作：方向键 / WASD、棋盘上滑动、或页面下方方向按钮；音效可开关。
+## Features
 
-## 技术说明
+- Random maze each run
+- Gem collection objective
+- Hint path
+- Three difficulties
+- Offline
 
-- 迷宫用深度优先（递归回溯）算法随机生成，保证有解；宝石优先放在离起点较远且彼此分散的位置。
-- 提示路径用广度优先搜索（BFS）求最短路。
-- 无任何第三方库、图片、字体或音频文件，音效由 WebAudio 现场合成；断网打开 `index.html` 即可玩。
+## Quick start
 
-## 本地运行
+Open the live demo above, or download `index.html` and open it in any modern browser. No build step, no dependencies.
 
-直接用浏览器打开 `index.html`，或在目录里起一个静态服务器：
+## Why this exists
 
-```bash
-python3 -m http.server 8000
-# 打开 http://localhost:8000
-```
+Built as an original, local-first tool: no account, no tracking, no server, and it keeps working offline. It is maintained under a quality-first open-source standard — real functionality only, no fake buttons or fabricated statistics.
 
-## 数据说明
+## Privacy
 
-无演示数据、无个人信息；成绩只保存在使用者自己的浏览器本地。
+Everything runs locally in your browser/terminal. No data is uploaded. Any demo data is fictional.
 
-## 许可
+## Known limitations
 
-MIT，见 [LICENSE](LICENSE)。原创作品。
+See [CHANGELOG.md](CHANGELOG.md) for the current state and planned improvements. This is a small single-purpose tool; it intentionally does not try to replace full-featured commercial products.
+
+## Contributing
+
+Issues and pull requests are welcome. Please verify core functionality by actually running it before submitting.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

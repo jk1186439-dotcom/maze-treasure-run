@@ -39,6 +39,10 @@ canvas{display:block;width:100%;height:auto;border-radius:14px;background:var(--
 .help b{color:var(--text)}
 footer{text-align:center;color:var(--muted);font-size:13px;margin-top:22px;line-height:1.7}
 @media(max-width:480px){.stats{grid-template-columns:repeat(2,1fr)}.dpad{grid-template-columns:repeat(3,72px)}}
+
+/* V3 accessibility: respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 </style>
 </head>
 <body>
